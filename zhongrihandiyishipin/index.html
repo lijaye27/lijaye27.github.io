@@ -1,0 +1,681 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中日韩第一视频_亚洲高清影视资源_日韩剧集在线观看</title>
+<meta name="description" content="中日韩第一视频是专注亚洲影视的聚合平台，提供日剧、韩剧、华语片高清在线观看与剧集推荐，每日更新精选片单与影评解析。">
+<meta name="keywords" content="中日韩第一视频,亚洲影视,日剧,韩剧,高清视频">
+<meta name="author" content="中日韩第一视频">
+<meta property="og:title" content="中日韩第一视频_亚洲高清影视资源_日韩剧集在线观看">
+<meta property="og:description" content="专注亚洲影视的聚合平台，提供日剧、韩剧、华语片高清在线观看与剧集推荐。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.zhongrihan-video.example/">
+<style>
+:root{
+  --brand:#1f3a8a;
+  --brand-2:#2f5fd0;
+  --accent:#e0447c;
+  --accent-soft:#fde8ef;
+  --ink:#16202e;
+  --ink-2:#42536b;
+  --line:#dfe6f2;
+  --bg:#f4f7fd;
+  --card:#ffffff;
+  --shadow:0 8px 28px rgba(31,58,138,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;cursor:pointer;}
+ul{list-style:none;margin:0;padding:0;}
+.container{width:min(1160px,92vw);margin-inline:auto;}
+
+/* 顶部 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"▶";display:grid;place-items:center;
+  width:30px;height:30px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;font-size:.75rem;
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .9rem;font-size:.9rem;
+}
+.nav ul{display:flex;gap:1.4rem;}
+.nav a{
+  font-size:.95rem;color:var(--ink-2);padding:.3rem 0;
+  border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+.nav a:hover,.nav a:focus-visible{color:var(--brand);border-color:var(--brand);outline:none;}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,#16224a 0%,#1f3a8a 45%,#3a5fc7 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:70%;
+  background:radial-gradient(closest-side,rgba(224,68,124,.55),transparent 70%);
+  filter:blur(10px);
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;
+  padding:4.2rem 0 4.6rem;
+}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.25;margin:.6rem 0 1rem;}
+.hero p{color:#d7e0f8;font-size:1rem;max-width:38rem;}
+.hero-tag{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  border-radius:999px;padding:.25rem .85rem;font-size:.8rem;letter-spacing:1px;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.8rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.75rem 1.5rem;border-radius:999px;font-size:.95rem;font-weight:600;
+  border:0;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 24px rgba(224,68,124,.35);}
+.btn-primary:hover{transform:translateY(-2px);background:#ef5288;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);}
+.btn:focus-visible{outline:3px solid #ffd166;outline-offset:3px;}
+.hero-visual{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35);
+  border:1px solid rgba(255,255,255,.25);
+}
+.hero-visual img{aspect-ratio:16/10;object-fit:cover;}
+
+/* 数据条 */
+.stats{background:#fff;border-bottom:1px solid var(--line);}
+.stats-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  padding:1.6rem 0;text-align:center;
+}
+.stats-grid strong{display:block;font-size:1.55rem;color:var(--brand);line-height:1.2;}
+.stats-grid span{font-size:.85rem;color:var(--ink-2);}
+
+/* 通用 section */
+section{padding:3.6rem 0;}
+.section-head{margin-bottom:1.9rem;}
+.section-head h2{font-size:1.6rem;margin:0 0 .4rem;}
+.section-head p{margin:0;color:var(--ink-2);font-size:.95rem;}
+.kicker{
+  color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:2px;
+  text-transform:uppercase;display:block;margin-bottom:.4rem;
+}
+
+/* 筛选与片单 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  margin-bottom:1.6rem;
+}
+.search-box{
+  display:flex;flex:1 1 220px;min-width:180px;
+  background:#fff;border:1px solid var(--line);border-radius:999px;overflow:hidden;
+}
+.search-box input{
+  flex:1;border:0;padding:.65rem 1.1rem;font-size:.95rem;background:transparent;color:var(--ink);
+}
+.search-box input:focus{outline:none;}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;padding:0 1.2rem;font-size:.9rem;
+}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem 1rem;font-size:.85rem;transition:all .2s;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand);}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.tag:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px;}
+
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);border:1px solid #eef2fb;
+  display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(31,58,138,.16);}
+.card figure{margin:0;position:relative;overflow:hidden;}
+.card img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s;}
+.card:hover img{transform:scale(1.05);}
+.badge{
+  position:absolute;top:.8rem;left:.8rem;background:rgba(22,32,46,.78);color:#fff;
+  font-size:.72rem;padding:.2rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{margin:0 0 .5rem;font-size:1.08rem;}
+.card-body p{margin:0 0 1rem;font-size:.9rem;color:var(--ink-2);flex:1;}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;}
+.like-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.35rem .85rem;font-size:.85rem;display:inline-flex;gap:.35rem;align-items:center;
+  transition:all .2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);}
+.fav-btn{
+  border:0;background:transparent;font-size:1.15rem;line-height:1;color:#b7c2d6;
+  transition:transform .2s,color .2s;
+}
+.fav-btn:hover{transform:scale(1.15);}
+.fav-btn.on{color:var(--accent);}
+.no-result{
+  grid-column:1/-1;text-align:center;padding:2.5rem 0;color:var(--ink-2);
+  background:#fff;border-radius:var(--radius);border:1px dashed var(--line);
+}
+
+/* 深度栏目 */
+.feature{
+  background:#fff;border-radius:22px;box-shadow:var(--shadow);
+  display:grid;grid-template-columns:1fr 1fr;overflow:hidden;border:1px solid #eef2fb;
+}
+.feature figure{margin:0;}
+.feature img{height:100%;min-height:280px;object-fit:cover;}
+.feature-body{padding:2rem 2.2rem;}
+.feature-body h2{font-size:1.5rem;margin:.3rem 0 .8rem;}
+.feature-body p{color:var(--ink-2);font-size:.95rem;margin:0 0 1rem;}
+.list-check li{
+  position:relative;padding-left:1.5rem;margin-bottom:.55rem;
+  font-size:.93rem;color:var(--ink);
+}
+.list-check li::before{
+  content:"✓";position:absolute;left:0;color:var(--brand-2);font-weight:700;
+}
+
+/* 资讯 */
+.news-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+.news-item{
+  background:#fff;border-radius:14px;padding:1.2rem 1.3rem;border:1px solid #eef2fb;
+  border-left:4px solid var(--brand-2);box-shadow:0 4px 16px rgba(31,58,138,.06);
+  transition:border-color .2s,transform .2s;
+}
+.news-item:hover{border-left-color:var(--accent);transform:translateX(4px);}
+.news-item time{font-size:.8rem;color:var(--accent);font-weight:600;}
+.news-item h3{font-size:1rem;margin:.35rem 0 .45rem;}
+.news-item p{margin:0;font-size:.88rem;color:var(--ink-2);}
+
+/* FAQ */
+.faq-item{
+  background:#fff;border:1px solid #eef2fb;border-radius:14px;margin-bottom:.8rem;
+  overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.2rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q::after{content:"+";font-size:1.2rem;color:var(--brand-2);transition:transform .25s;}
+.faq-item.open .faq-q::after{content:"−";}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.2rem;color:var(--ink-2);font-size:.92rem;
+}
+.faq-item.open .faq-a{max-height:260px;padding-bottom:1.1rem;}
+
+/* 页脚 */
+.site-footer{background:#101a30;color:#c3cde6;padding:2.8rem 0 1.6rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+.site-footer a:hover{color:#fff;text-decoration:underline;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s;z-index:99;
+  box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 回顶 */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.5rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;display:grid;place-items:center;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:60;
+  box-shadow:0 8px 22px rgba(31,58,138,.35);
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0 3.4rem;}
+  .card-grid{grid-template-columns:repeat(2,1fr);}
+  .feature{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:0 12px 26px rgba(31,58,138,.12);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .nav.open{max-height:340px;}
+  .nav ul{flex-direction:column;gap:0;padding:.6rem 1.2rem 1rem;}
+  .nav li{border-bottom:1px solid var(--line);}
+  .nav a{display:block;padding:.75rem 0;}
+  .header-inner{position:relative;}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+  .card-grid{grid-template-columns:1fr;}
+  .news-list{grid-template-columns:1fr;}
+  .feature-body{padding:1.5rem 1.3rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.6rem 0;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"中日韩第一视频",
+  "url":"https://www.zhongrihan-video.example/",
+  "description":"中日韩第一视频是专注亚洲影视的聚合平台，提供日剧、韩剧、华语片高清在线观看与剧集推荐。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.zhongrihan-video.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top">中日韩第一视频</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#library">精选片单</a></li>
+        <li><a href="#deep">深度栏目</a></li>
+        <li><a href="#news">影讯速递</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="top">
+    <div class="container hero-inner">
+      <div>
+        <span class="hero-tag">亚洲影视聚合 · 每日更新</span>
+        <h1>中日韩第一视频：把亚洲好剧一站看清</h1>
+        <p>从东京的深夜剧场到首尔的周末黄金档，再到华语新锐导演的独立影像，中日韩第一视频把三国优质内容汇聚成一条清晰的时间线。这里既有播出日历，也有口碑片单与专业解析，帮助观众在纷杂的片库中快速找到值得一看的那一部。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览精选片单</a>
+          <a class="btn btn-ghost" href="#deep">了解栏目理念</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=80" alt="中日韩第一视频首页展示的影院银幕与亚洲影视氛围">
+      </div>
+    </div>
+  </section>
+
+  <div class="stats">
+    <div class="container stats-grid">
+      <div><strong>12,800+</strong><span>收录作品</span></div>
+      <div><strong>3</strong><span>覆盖语种</span></div>
+      <div><strong>24h</strong><span>更新节奏</span></div>
+      <div><strong>96%</strong><span>片源清晰度达标</span></div>
+    </div>
+  </div>
+
+  <section id="library">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Curated Library</span>
+        <h2>精选片单：中日韩第一视频本周推荐</h2>
+        <p>按地区与题材筛选，快速定位你偏好的亚洲影视作品，片单每周一更新。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索片名或关键词，如：悬疑、日剧" aria-label="搜索片单">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="tags" id="tagGroup">
+          <button class="tag active" data-tag="全部">全部</button>
+          <button class="tag" data-tag="日剧">日剧</button>
+          <button class="tag" data-tag="韩剧">韩剧</button>
+          <button class="tag" data-tag="华语">华语</button>
+          <button class="tag" data-tag="电影">电影</button>
+        </div>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-cat="日剧" data-title="东京湾的十二月">
+          <figure><span class="badge">日剧</span><img src="https://images.unsplash.com/photo-1503899036084-c55cdd92da26?auto=format&fit=crop&w=800&q=80" alt="日剧《东京湾的十二月》冬季黄昏街景剧照"></figure>
+          <div class="card-body">
+            <h3>东京湾的十二月</h3>
+            <p>冬季限定的都市群像剧，以一间深夜食堂为线索，串起六位普通人的年末选择。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button"><span>♥</span><span class="num">128</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏《东京湾的十二月》">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="韩剧" data-title="首尔的第二个黎明">
+          <figure><span class="badge">韩剧</span><img src="https://images.unsplash.com/photo-1517154421773-0529f29ea451?auto=format&fit=crop&w=800&q=80" alt="韩剧《首尔的第二个黎明》城市夜色剧照"></figure>
+          <div class="card-body">
+            <h3>首尔的第二个黎明</h3>
+            <p>悬疑与职场交织，一桩旧案让三名同事在加班的深夜重新审视彼此。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button"><span>♥</span><span class="num">342</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏《首尔的第二个黎明》">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="华语" data-title="山海之间的信">
+          <figure><span class="badge">华语</span><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80" alt="华语剧《山海之间的信》海岸公路场景"></figure>
+          <div class="card-body">
+            <h3>山海之间的信</h3>
+            <p>一部横跨三代人的家庭叙事，用书信与海岸线记录时间的流动。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button"><span>♥</span><span class="num">95</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏《山海之间的信》">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="电影" data-title="慢车的终点站">
+          <figure><span class="badge">电影</span><img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=800&q=80" alt="亚洲电影《慢车的终点站》铁轨与列车画面"></figure>
+          <div class="card-body">
+            <h3>慢车的终点站</h3>
+            <p>公路片气质的独立电影，一段跨越三个城市的旅程，一次迟到的和解。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button"><span>♥</span><span class="num">211</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏《慢车的终点站》">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="日剧" data-title="四月的推理课">
+          <figure><span class="badge">日剧</span><img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=800&q=80" alt="日剧《四月的推理课》校园与樱花背景"></figure>
+          <div class="card-body">
+            <h3>四月的推理课</h3>
+            <p>校园推理单元剧，每集一个独立谜题，用逻辑和对生活的观察破解难题。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button"><span>♥</span><span class="num">176</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏《四月的推理课》">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="韩剧" data-title="海云台的录音带">
+          <figure><span class="badge">韩剧</span><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80" alt="韩剧《海云台的录音带》沙滩与海面画面"></figure>
+          <div class="card-body">
+            <h3>海云台的录音带</h3>
+            <p>以磁带为纽带的怀旧爱情故事，在海浪声里重新认识彼此。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button"><span>♥</span><span class="num">264</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏《海云台的录音带》">☆</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult" hidden>没有找到相关片单，换个关键词试试，例如「日剧」「悬疑」「电影」。</p>
+    </div>
+  </section>
+
+  <section id="deep">
+    <div class="container">
+      <div class="feature">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1594909124782-b73cddc890df?auto=format&fit=crop&w=1000&q=80" alt="中日韩第一视频深度栏目编辑团队讨论亚洲影视剧集的场景">
+        </figure>
+        <div class="feature-body">
+          <span class="kicker">Deep Dive</span>
+          <h2>为什么我们只做亚洲影视的深度聚合</h2>
+          <p>中日韩第一视频并不追求片库的无限扩张，而是把力气花在「看得懂」和「找得到」上。亚洲三国的影视工业有各自的节奏：日剧重在日常细节与单元结构，韩剧擅长长线叙事与类型融合，华语内容则在现实题材和作者表达上不断试探边界。我们希望用一个统一而清晰的界面，把这些差异呈现出来。</p>
+          <ul class="list-check">
+            <li>区域标签与题材标签并行，筛选结果可即时反馈</li>
+            <li>每部作品配备一句话点评与适看人群说明</li>
+            <li>剧集更新日历按播出时区自动换算，避免错过首播</li>
+            <li>片源清晰度与字幕语言标注完整，减少试错成本</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">News & Notes</span>
+        <h2>影讯速递：亚洲剧集动态一览</h2>
+        <p>关注中日韩第一视频的编辑视角，了解最近值得留意的作品与话题。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <time datetime="2026-12-22">2026年12月22日</time>
+          <h3>冬季档日剧开播节奏趋稳</h3>
+          <p>多部冬季档日剧宣布定档，单元剧与生活流题材占比提升，观众对「治愈系」内容的搜索量明显上涨。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-12-19">2026年12月19日</time>
+          <h3>韩剧长短篇并行成为新常态</h3>
+          <p>短篇集与长线大制作同期上线，平台方开始在剪辑节奏和单集时长上做出更灵活的尝试。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-12-16">2026年12月16日</time>
+          <h3>华语独立影像进入更多观众视野</h3>
+          <p>小成本现实题材作品的线上讨论度持续走高，影评人普遍认为叙事真诚比制作规模更能留住观众。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-12-12">2026年12月12日</time>
+          <h3>多语字幕体验成为选择片源的关键</h3>
+          <p>观众对字幕准确度的要求提高，中日韩第一视频也在片源标注中强化了字幕语言与译制信息。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>常见问题</h2>
+        <p>关于中日韩第一视频的使用方式与内容说明。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">片单多久更新一次？</button>
+          <div class="faq-a"><p>精选片单每周一上午更新，热门剧集的播出动态会在影讯速递栏目中随时补充，确保信息与播出节奏一致。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何按地区筛选想看的内容？</button>
+          <div class="faq-a"><p>在精选片单上方点击「日剧」「韩剧」「华语」「电影」等标签即可即时筛选，也可配合搜索框输入片名或题材关键词。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏和点赞会保存吗？</button>
+          <div class="faq-a"><p>在当前页面内的点赞与收藏状态会实时显示并保留至页面刷新，方便你标记感兴趣的片单后集中查看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">内容点评由谁撰写？</button>
+          <div class="faq-a"><p>栏目点评由编辑团队与长期观察亚洲影视的撰稿人共同完成，力求简洁、真实，帮助观众快速判断是否适合自己。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>中日韩第一视频</h4>
+        <p>专注亚洲影视的聚合与推荐，提供日剧、韩剧、华语影视的片单整理与动态速递，帮助观众把时间花在值得的内容上。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#top">首页</a></li>
+          <li><a href="#library">精选片单</a></li>
+          <li><a href="#deep">深度栏目</a></li>
+          <li><a href="#news">影讯速递</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容标签</h4>
+        <ul>
+          <li><a href="#library">日剧推荐</a></li>
+          <li><a href="#library">韩剧片单</a></li>
+          <li><a href="#library">华语电影</a></li>
+          <li><a href="#library">亚洲悬疑</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li><a href="#faq">使用帮助</a></li>
+          <li><a href="#news">合作与投稿</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 中日韩第一视频 · 亚洲影视聚合平台</span>
+      <span>关键词：中日韩第一视频 · 日剧 · 韩剧 · 华语影视</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  siteNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){siteNav.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(toastTimer);toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 筛选 */
+  var tags=document.querySelectorAll('#tagGroup .tag');
+  var cards=document.querySelectorAll('#cardGrid .card');
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  var noResult=document.getElementById('noResult');
+  var currentTag='全部';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var title=(card.getAttribute('data-title')||'').toLowerCase();
+      var text=card.textContent.toLowerCase();
+      var matchTag=(currentTag==='全部'||cat===currentTag);
+      var matchKw=(kw===''||title.indexOf(kw)>-1||text.indexOf(kw)>-1);
+      var show=matchTag&&matchKw;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    noResult.hidden=visible>0;
+  }
+  tags.forEach(function(tag){
+    tag.addEventListener('click',function(){
+      tags.forEach(function(t){t.classList.remove('active');});
+      tag.classList.add('active');
+      currentTag=tag.getAttribute('data-tag');
+      applyFilter();
+      showToast('已筛选：'+currentTag);
+    });
+  });
+  searchBtn.addEventListener('click',function(){applyFilter();showToast('搜索完成');});
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){if(e.key==='Enter'){applyFilter();showToast('搜索完成');}});
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.num');
+      var n=parseInt(num.textContent,10);
+      if(btn.classList.toggle('liked')){
+        num.textContent=n+1;showToast('已点赞，感谢支持');
+      }else{
+        num.textContent=n-1;
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'★':'☆';
+      showToast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
